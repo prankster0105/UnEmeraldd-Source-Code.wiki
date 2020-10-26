@@ -1,0 +1,1 @@
+The bot now takes on the title of "FadeBot", and is functioning in a dead server called [FadeKey Studios](https://discord.gg/TDukJB)
